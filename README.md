@@ -1,3 +1,5 @@
+NOTE : Untuk ScreenShoot ada di folder ScreenShoot
+
 <h1 align="center">Ant Design Pro</h1>
 
 <div align="center">
